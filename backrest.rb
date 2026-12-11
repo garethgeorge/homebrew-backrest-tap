@@ -5,20 +5,20 @@
 class Backrest < Formula
   desc "Backrest is a web UI and orchestrator for restic backup."
   homepage "https://github.com/garethgeorge/backrest"
-  version "1.15.0"
+  version "1.15.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Darwin_x86_64.tar.gz"
-      sha256 "3f300ca92b1bb62bc5a62688f20fb057a58461da13e018e74f79c0aade00f87c"
+      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Darwin_x86_64.tar.gz"
+      sha256 "67166747442d2263dac7d44529da40fd7844e632a7acda505d6b97ac4c097ad3"
 
       define_method(:install) do
         bin.install "backrest"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Darwin_arm64.tar.gz"
-      sha256 "b55babb1cd88c7cfebbb19e88bbf5291e01af86118af1bebe21984d7922f33b8"
+      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Darwin_arm64.tar.gz"
+      sha256 "38c391304692ac67dbbe7bbaebf7a21236357c20ebbdd9cd9f767ebeaf13d10c"
 
       define_method(:install) do
         bin.install "backrest"
@@ -28,22 +28,22 @@ class Backrest < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Linux_x86_64.tar.gz"
-      sha256 "f7d6b8e9ca2daca3fc27a344a2446acca3f673cd2808ac23271fd920ee68d07b"
+      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Linux_x86_64.tar.gz"
+      sha256 "d1e651847794bcea746638915a7072b9f2b1284758c3dcbbc5d2e9572a20a565"
       define_method(:install) do
         bin.install "backrest"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Linux_armv6.tar.gz"
-      sha256 "6d09718fe34168bf998d62008dd7a91d1429642a28fe639602eaa6f6b3caabc5"
+      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Linux_armv6.tar.gz"
+      sha256 "738fed81ed9286d33752d29a8286fd1edd4bcfb50b8b32934536e10fe434edcc"
       define_method(:install) do
         bin.install "backrest"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Linux_arm64.tar.gz"
-      sha256 "fc8505b3e4b0409d5202249c436cc1f43c47bca2999f5a89237cb34bce27b4ad"
+      url "https://github.com/garethgeorge/backrest/releases/download/v1.15.1/backrest_Linux_arm64.tar.gz"
+      sha256 "fec8e8d6165c39c85be634ae9405c6d8ccf954af77cf2193572911e9a0b54eac"
       define_method(:install) do
         bin.install "backrest"
       end
